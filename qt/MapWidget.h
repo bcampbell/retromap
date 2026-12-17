@@ -23,12 +23,12 @@ public:
     virtual ~MapWidget();
 
     // MapEditor implementations
-    virtual void CurMapChanged();
-    virtual void MapModified(MapRect const& dirty);
-    virtual void EntsModified();
-    virtual void SetCursor(MapRect const& area);
-    virtual void HideCursor();
-    virtual void EntSelectionChanged();
+    virtual void CurMapChanged() override;
+    virtual void MapModified(MapRect const& dirty) override;
+    virtual void EntsModified() override;
+    virtual void SetCursor(MapRect const& area) override;
+    virtual void HideCursor() override;
+    virtual void EntSelectionChanged() override;
 
     void ShowGrid(bool yesno);
     bool IsGridShown() const {return mShowGrid;}
@@ -39,11 +39,11 @@ signals:
     void entSelectionChanged();
 
 protected:
-    void mousePressEvent(QMouseEvent *event);
-    void mouseMoveEvent(QMouseEvent *event);
-    void mouseReleaseEvent(QMouseEvent *event);
-    void wheelEvent(QWheelEvent *event);
-    void paintEvent(QPaintEvent *event);
+    void mousePressEvent(QMouseEvent *event) override;
+    void mouseMoveEvent(QMouseEvent *event) override;
+    void mouseReleaseEvent(QMouseEvent *event) override;
+    void wheelEvent(QWheelEvent *event) override;
+    void paintEvent(QPaintEvent *event) override;
     QSize sizeHint() const override;
 
 private:

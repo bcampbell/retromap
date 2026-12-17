@@ -26,13 +26,13 @@ public:
     virtual ~MainWindow();
 
     // IModelListener
-    virtual void EditorPenChanged();
-    virtual void EditorBrushChanged();
-    virtual void EditorToolChanged();
-    virtual void ProjCharsetModified();
-    virtual void ProjMapModified(int mapNum, MapRect const& dirty);
-    virtual void ProjMapsInserted(int mapNum, int count);
-    virtual void ProjMapsRemoved(int mapNum, int count);
+    virtual void EditorPenChanged() override;
+    virtual void EditorBrushChanged() override;
+    virtual void EditorToolChanged() override;
+    virtual void ProjCharsetModified() override;
+    virtual void ProjMapModified(int mapNum, MapRect const& dirty) override;
+    virtual void ProjMapsInserted(int mapNum, int count) override;
+    virtual void ProjMapsRemoved(int mapNum, int count) override;
 protected:
     void closeEvent(QCloseEvent *event) override;
     void createWidgets();

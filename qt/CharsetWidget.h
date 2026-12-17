@@ -26,12 +26,12 @@ signals:
     void leftChanged(int newTile);
     void rightChanged(int newTile);
 protected:
-    void mousePressEvent(QMouseEvent *event);
-    void mouseMoveEvent(QMouseEvent *event);
-    void mouseReleaseEvent(QMouseEvent *event);
-//    void wheelEvent(QWheelEvent *event);
-    void paintEvent(QPaintEvent *event);
-//    void resizeEvent(QResizeEvent *event);
+    void mousePressEvent(QMouseEvent *event) override;
+    void mouseMoveEvent(QMouseEvent *event) override;
+    void mouseReleaseEvent(QMouseEvent *event) override;
+//    void wheelEvent(QWheelEvent *event) override;
+    void paintEvent(QPaintEvent *event) override;
+//    void resizeEvent(QResizeEvent *event) override;
     QSize sizeHint() const override;
 private:
     QRect TileBound(int tile) const;

@@ -7,8 +7,6 @@
 #include <QMouseEvent>
 #include <QPainterPath>
 
-constexpr int CURSORPENW = 3;
-
 WorldWidget::WorldWidget(QWidget* parent, Model& model) : QWidget(parent), mModel(model), mCurMap(-1)
 {
     setSizePolicy(QSizePolicy::Preferred, QSizePolicy::Preferred);

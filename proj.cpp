@@ -2,6 +2,7 @@
 
 #include <format>
 #include <algorithm>
+#include <charconv>
 
 void MapRect::Merge(MapRect const& other) {
     if (IsEmpty()) {
